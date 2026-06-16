@@ -1,0 +1,70 @@
+html { font-size: 62.5%; }
+
+body{
+    background-color: rgb(235, 87, 13);
+    font-size:1.6rem;
+    font-family: "Average Sans", sans-serif;
+ }
+
+header{
+    background-color: rgb(151, 7, 7);
+    font-size:2rem;
+}
+
+main{
+    background-color: rgb(188, 58, 11);
+}
+
+h1{
+    color: rgb(255, 115, 0);
+    text-align: center;
+    font-size:4rem;
+}
+
+h2{
+    font-size: 3em;
+}
+
+section{
+    width:6rem;
+    height: 6rem;
+    background-color: rgb(255, 254, 248);
+    animation-name:fadeIn;
+    animation-duration:2s;
+    animation-delay:1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+} 
+
+.black-ops-one-regular {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ole-regular {
+  font-family: "Ole", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.average-sans-regular {
+  font-family: "Average Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        border-radius:0rem;
+    }
+
+    to{
+        opacity:1;
+        border-radius:4rem;
+        background-color: rgb(232, 139, 0);
+    }
+    
+}
